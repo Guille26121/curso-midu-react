@@ -1,0 +1,17 @@
+.tic-tac-row {
+  display: flex;
+}
+
+.tic-tac-grid{
+  border: 10px solid var(--primary-color);
+}
+
+.tic-tac-tourn{
+  text-align: center;
+  margin-bottom: 2em;
+}
+
+h1{
+  font-size: 2em;
+  text-align: center;
+}
